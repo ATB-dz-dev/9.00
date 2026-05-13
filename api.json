@@ -1,1 +1,350 @@
-[{"wilayaNameAr":"ادرار","wilayaNameFr":"Adrar","wilayaCode":"01","available":false},{"wilayaNameAr":"الشلف","wilayaNameFr":"Chlef","wilayaCode":"02","available":false},{"wilayaNameAr":"الأغواط","wilayaNameFr":"Laghouat","wilayaCode":"03","available":false},{"wilayaNameAr":"أم البواقي","wilayaNameFr":"Oum El Bouaghi","wilayaCode":"04","available":false},{"wilayaNameAr":"باتنة","wilayaNameFr":"Batna","wilayaCode":"05","available":false},{"wilayaNameAr":"بجاية","wilayaNameFr":"Béjaia","wilayaCode":"06","available":false},{"wilayaNameAr":"بسكرة","wilayaNameFr":"Biskra","wilayaCode":"07","available":false},{"wilayaNameAr":"بشار","wilayaNameFr":"Béchar","wilayaCode":"08","available":false},{"wilayaNameAr":"البليدة","wilayaNameFr":"Blida","wilayaCode":"09","available":false},{"wilayaNameAr":"البويرة","wilayaNameFr":"Bouira","wilayaCode":"10","available":false},{"wilayaNameAr":"تمنراست","wilayaNameFr":"Tamanrasset","wilayaCode":"11","available":false},{"wilayaNameAr":"تبسة","wilayaNameFr":"Tébessa","wilayaCode":"12","available":false},{"wilayaNameAr":"تلمسان","wilayaNameFr":"Tlemcen","wilayaCode":"13","available":false},{"wilayaNameAr":"تيارت","wilayaNameFr":"Tiaret","wilayaCode":"14","available":false},{"wilayaNameAr":"تيزي وزو","wilayaNameFr":"Tizi Ouzou","wilayaCode":"15","available":false},{"wilayaNameAr":"الجزائر","wilayaNameFr":"Alger","wilayaCode":"16","available":false},{"wilayaNameAr":"الجلفة","wilayaNameFr":"Djelfa","wilayaCode":"17","available":false},{"wilayaNameAr":"جيجل","wilayaNameFr":"Jijel","wilayaCode":"18","available":false},{"wilayaNameAr":"سطيف","wilayaNameFr":"Sétif","wilayaCode":"19","available":false},{"wilayaNameAr":"سعيدة","wilayaNameFr":"Saïda","wilayaCode":"20","available":false},{"wilayaNameAr":"سكيكدة","wilayaNameFr":"Skikda","wilayaCode":"21","available":false},{"wilayaNameAr":"سيدي بلعباس","wilayaNameFr":"Sidi Bel Abbès","wilayaCode":"22","available":false},{"wilayaNameAr":"عنابة","wilayaNameFr":"Annaba","wilayaCode":"23","available":false},{"wilayaNameAr":"قالمة","wilayaNameFr":"Guelma","wilayaCode":"24","available":false},{"wilayaNameAr":"قسنطينة","wilayaNameFr":"Constantine","wilayaCode":"25","available":false},{"wilayaNameAr":"المدية","wilayaNameFr":"Médéa","wilayaCode":"26","available":false},{"wilayaNameAr":"مستغانم","wilayaNameFr":"Mostaganem","wilayaCode":"27","available":false},{"wilayaNameAr":"المسيلة","wilayaNameFr":"M'Sila","wilayaCode":"28","available":false},{"wilayaNameAr":"معسكر","wilayaNameFr":"Mascara","wilayaCode":"29","available":false},{"wilayaNameAr":"ورقلة","wilayaNameFr":"Ouargla","wilayaCode":"30","available":false},{"wilayaNameAr":"وهران","wilayaNameFr":"Oran","wilayaCode":"31","available":false},{"wilayaNameAr":"البيض","wilayaNameFr":"El Bayadh","wilayaCode":"32","available":false},{"wilayaNameAr":"اليزي","wilayaNameFr":"Illizi","wilayaCode":"33","available":false},{"wilayaNameAr":"برج بوعريريج","wilayaNameFr":"Bordj Bou Arréridj","wilayaCode":"34","available":false},{"wilayaNameAr":"بومرداس","wilayaNameFr":"Boumerdès","wilayaCode":"35","available":false},{"wilayaNameAr":"الطارف","wilayaNameFr":"El Tarf","wilayaCode":"36","available":false},{"wilayaNameAr":"تندوف","wilayaNameFr":"Tindouf","wilayaCode":"37","available":false},{"wilayaNameAr":"تيسمسيلت","wilayaNameFr":"Tissemsilt","wilayaCode":"38","available":false},{"wilayaNameAr":"الوادي","wilayaNameFr":"El Oued","wilayaCode":"39","available":false},{"wilayaNameAr":"خنشلة","wilayaNameFr":"Khenchela","wilayaCode":"40","available":false},{"wilayaNameAr":"سوق أهراس","wilayaNameFr":"Souk Ahras","wilayaCode":"41","available":false},{"wilayaNameAr":"تيبازة","wilayaNameFr":"Tipaza","wilayaCode":"42","available":false},{"wilayaNameAr":"ميلة","wilayaNameFr":"Mila","wilayaCode":"43","available":false},{"wilayaNameAr":"عين الدفلى","wilayaNameFr":"Aïn Defla","wilayaCode":"44","available":false},{"wilayaNameAr":"النعامة","wilayaNameFr":"Naâma","wilayaCode":"45","available":false},{"wilayaNameAr":"عين تموشنت","wilayaNameFr":"Aïn Témouchent","wilayaCode":"46","available":false},{"wilayaNameAr":"غرداية","wilayaNameFr":"Ghardaïa","wilayaCode":"47","available":false},{"wilayaNameAr":"غليزان","wilayaNameFr":"Relizane","wilayaCode":"48","available":false},{"wilayaNameAr":"تيميمون","wilayaNameFr":"Timimoun","wilayaCode":"49","available":false},{"wilayaNameAr":"برج باجي مختار","wilayaNameFr":"Bordj Badji Mokhtar","wilayaCode":"50","available":false},{"wilayaNameAr":"أولاد جلال","wilayaNameFr":"Ouled Djellal","wilayaCode":"51","available":false},{"wilayaNameAr":"بني عباس","wilayaNameFr":"Béni Abbès","wilayaCode":"52","available":false},{"wilayaNameAr":"عين صالح","wilayaNameFr":"In Salah","wilayaCode":"53","available":false},{"wilayaNameAr":"إن قزام","wilayaNameFr":"In Guezzam","wilayaCode":"54","available":false},{"wilayaNameAr":"تقرت","wilayaNameFr":"Touggourt","wilayaCode":"55","available":false},{"wilayaNameAr":"جانت","wilayaNameFr":"Djanet","wilayaCode":"56","available":false},{"wilayaNameAr":"المغير","wilayaNameFr":"El M'Ghair","wilayaCode":"57","available":false},{"wilayaNameAr":"المنيعة","wilayaNameFr":"El Menia","wilayaCode":"58","available":false}]
+[
+    {
+        "wilayaNameAr": "ادرار",
+        "wilayaNameFr": "Adrar",
+        "wilayaCode": "01",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "الشلف",
+        "wilayaNameFr": "Chlef",
+        "wilayaCode": "02",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "الأغواط",
+        "wilayaNameFr": "Laghouat",
+        "wilayaCode": "03",
+        "available": true
+    },
+    {
+        "wilayaNameAr": "أم البواقي",
+        "wilayaNameFr": "Oum El Bouaghi",
+        "wilayaCode": "04",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "باتنة",
+        "wilayaNameFr": "Batna",
+        "wilayaCode": "05",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "بجاية",
+        "wilayaNameFr": "Béjaia",
+        "wilayaCode": "06",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "بسكرة",
+        "wilayaNameFr": "Biskra",
+        "wilayaCode": "07",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "بشار",
+        "wilayaNameFr": "Béchar",
+        "wilayaCode": "08",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "البليدة",
+        "wilayaNameFr": "Blida",
+        "wilayaCode": "09",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "البويرة",
+        "wilayaNameFr": "Bouira",
+        "wilayaCode": "10",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تمنراست",
+        "wilayaNameFr": "Tamanrasset",
+        "wilayaCode": "11",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تبسة",
+        "wilayaNameFr": "Tébessa",
+        "wilayaCode": "12",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تلمسان",
+        "wilayaNameFr": "Tlemcen",
+        "wilayaCode": "13",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تيارت",
+        "wilayaNameFr": "Tiaret",
+        "wilayaCode": "14",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تيزي وزو",
+        "wilayaNameFr": "Tizi Ouzou",
+        "wilayaCode": "15",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "الجزائر",
+        "wilayaNameFr": "Alger",
+        "wilayaCode": "16",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "الجلفة",
+        "wilayaNameFr": "Djelfa",
+        "wilayaCode": "17",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "جيجل",
+        "wilayaNameFr": "Jijel",
+        "wilayaCode": "18",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "سطيف",
+        "wilayaNameFr": "Sétif",
+        "wilayaCode": "19",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "سعيدة",
+        "wilayaNameFr": "Saïda",
+        "wilayaCode": "20",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "سكيكدة",
+        "wilayaNameFr": "Skikda",
+        "wilayaCode": "21",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "سيدي بلعباس",
+        "wilayaNameFr": "Sidi Bel Abbès",
+        "wilayaCode": "22",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "عنابة",
+        "wilayaNameFr": "Annaba",
+        "wilayaCode": "23",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "قالمة",
+        "wilayaNameFr": "Guelma",
+        "wilayaCode": "24",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "قسنطينة",
+        "wilayaNameFr": "Constantine",
+        "wilayaCode": "25",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "المدية",
+        "wilayaNameFr": "Médéa",
+        "wilayaCode": "26",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "مستغانم",
+        "wilayaNameFr": "Mostaganem",
+        "wilayaCode": "27",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "المسيلة",
+        "wilayaNameFr": "M'Sila",
+        "wilayaCode": "28",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "معسكر",
+        "wilayaNameFr": "Mascara",
+        "wilayaCode": "29",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "ورقلة",
+        "wilayaNameFr": "Ouargla",
+        "wilayaCode": "30",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "وهران",
+        "wilayaNameFr": "Oran",
+        "wilayaCode": "31",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "البيض",
+        "wilayaNameFr": "El Bayadh",
+        "wilayaCode": "32",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "اليزي",
+        "wilayaNameFr": "Illizi",
+        "wilayaCode": "33",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "برج بوعريريج",
+        "wilayaNameFr": "Bordj Bou Arréridj",
+        "wilayaCode": "34",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "بومرداس",
+        "wilayaNameFr": "Boumerdès",
+        "wilayaCode": "35",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "الطارف",
+        "wilayaNameFr": "El Tarf",
+        "wilayaCode": "36",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تندوف",
+        "wilayaNameFr": "Tindouf",
+        "wilayaCode": "37",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تيسمسيلت",
+        "wilayaNameFr": "Tissemsilt",
+        "wilayaCode": "38",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "الوادي",
+        "wilayaNameFr": "El Oued",
+        "wilayaCode": "39",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "خنشلة",
+        "wilayaNameFr": "Khenchela",
+        "wilayaCode": "40",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "سوق أهراس",
+        "wilayaNameFr": "Souk Ahras",
+        "wilayaCode": "41",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تيبازة",
+        "wilayaNameFr": "Tipaza",
+        "wilayaCode": "42",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "ميلة",
+        "wilayaNameFr": "Mila",
+        "wilayaCode": "43",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "عين الدفلى",
+        "wilayaNameFr": "Aïn Defla",
+        "wilayaCode": "44",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "النعامة",
+        "wilayaNameFr": "Naâma",
+        "wilayaCode": "45",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "عين تموشنت",
+        "wilayaNameFr": "Aïn Témouchent",
+        "wilayaCode": "46",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "غرداية",
+        "wilayaNameFr": "Ghardaïa",
+        "wilayaCode": "47",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "غليزان",
+        "wilayaNameFr": "Relizane",
+        "wilayaCode": "48",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تيميمون",
+        "wilayaNameFr": "Timimoun",
+        "wilayaCode": "49",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "برج باجي مختار",
+        "wilayaNameFr": "Bordj Badji Mokhtar",
+        "wilayaCode": "50",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "أولاد جلال",
+        "wilayaNameFr": "Ouled Djellal",
+        "wilayaCode": "51",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "بني عباس",
+        "wilayaNameFr": "Béni Abbès",
+        "wilayaCode": "52",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "عين صالح",
+        "wilayaNameFr": "In Salah",
+        "wilayaCode": "53",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "إن قزام",
+        "wilayaNameFr": "In Guezzam",
+        "wilayaCode": "54",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "تقرت",
+        "wilayaNameFr": "Touggourt",
+        "wilayaCode": "55",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "جانت",
+        "wilayaNameFr": "Djanet",
+        "wilayaCode": "56",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "المغير",
+        "wilayaNameFr": "El M'Ghair",
+        "wilayaCode": "57",
+        "available": false
+    },
+    {
+        "wilayaNameAr": "المنيعة",
+        "wilayaNameFr": "El Menia",
+        "wilayaCode": "58",
+        "available": false
+    }
+]
